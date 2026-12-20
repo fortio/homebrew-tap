@@ -5,21 +5,21 @@
 class Sshdtui < Formula
   desc "Ansipixels sshd tui demoes menu server"
   homepage "https://fortio.org/"
-  version "0.8.1"
+  version "0.8.2"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fortio/sshdtui/releases/download/v0.8.1/sshdtui_0.8.1_darwin_amd64.zip"
-      sha256 "c9a007ae8be9d233a2e5c8db09ecf2900a3b084b25fbcdf77562c3f266872d44"
+      url "https://github.com/fortio/sshdtui/releases/download/v0.8.2/sshdtui_0.8.2_darwin_amd64.zip"
+      sha256 "08b5a0e2e0e808ed31108785d1d6bbef715b47cb22083bc1c522e90d422a768b"
 
       define_method(:install) do
         bin.install "sshdtui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fortio/sshdtui/releases/download/v0.8.1/sshdtui_0.8.1_darwin_arm64.zip"
-      sha256 "b8b6b0da3ca21ed7c183b87006654d7afa8ae85e74b397d00cdec347331186f8"
+      url "https://github.com/fortio/sshdtui/releases/download/v0.8.2/sshdtui_0.8.2_darwin_arm64.zip"
+      sha256 "b29275e018a0b8a3cc42440e9ab0da7bbbf6e90c8bd4975d126cfe8ec610223e"
 
       define_method(:install) do
         bin.install "sshdtui"
@@ -29,15 +29,15 @@ class Sshdtui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fortio/sshdtui/releases/download/v0.8.1/sshdtui_0.8.1_linux_amd64.tar.gz"
-      sha256 "ec6cf893e3c515757ccd9bfd19797ee10d602db35ea410f800509b856c795d64"
+      url "https://github.com/fortio/sshdtui/releases/download/v0.8.2/sshdtui_0.8.2_linux_amd64.tar.gz"
+      sha256 "aa75f67ed6bac786b1ae174cff03c29d753208b85c0e2bfaae8287e0cbe197e4"
       define_method(:install) do
         bin.install "sshdtui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fortio/sshdtui/releases/download/v0.8.1/sshdtui_0.8.1_linux_arm64.tar.gz"
-      sha256 "1be8e00e282b558032253dfbf3fef93043a9a0b3c27296ca82e5f68b3c48b43d"
+      url "https://github.com/fortio/sshdtui/releases/download/v0.8.2/sshdtui_0.8.2_linux_arm64.tar.gz"
+      sha256 "7ea0e3a2a0c1e10fbd9d7d5f1b4da01562e8fe1f323e44fb495f56b0821ba56a"
       define_method(:install) do
         bin.install "sshdtui"
       end
