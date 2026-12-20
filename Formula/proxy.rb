@@ -5,21 +5,21 @@
 class Proxy < Formula
   desc "TLS ingress reverse proxy and multiplexer with autocert and simple routing rules"
   homepage "https://fortio.org/"
-  version "1.33.0"
+  version "1.33.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fortio/proxy/releases/download/v1.33.0/proxy_1.33.0_darwin_amd64.zip"
-      sha256 "2ea8125a568344bac55bf9c5327e99925833510b77b11d459efd2feb485aff71"
+      url "https://github.com/fortio/proxy/releases/download/v1.33.1/proxy_1.33.1_darwin_amd64.zip"
+      sha256 "ac43401693fe2b7853427c7a7bb334d3d5443c1e00fcf93c851d364f380cbb53"
 
       define_method(:install) do
         bin.install "proxy"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fortio/proxy/releases/download/v1.33.0/proxy_1.33.0_darwin_arm64.zip"
-      sha256 "14d0284be0aead94b18f3c4e75a27eba040bdab224ac60889daf8535cea1acbf"
+      url "https://github.com/fortio/proxy/releases/download/v1.33.1/proxy_1.33.1_darwin_arm64.zip"
+      sha256 "0ebcf5821397ec7c7f308022a065b4e203112f8362bc24576d891916c6c548f8"
 
       define_method(:install) do
         bin.install "proxy"
@@ -29,15 +29,15 @@ class Proxy < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fortio/proxy/releases/download/v1.33.0/proxy_1.33.0_linux_amd64.tar.gz"
-      sha256 "d04b268eb6330b0663675a0137e6dc97c6e7ec045dbe93cff1cea4fcb8d5aa65"
+      url "https://github.com/fortio/proxy/releases/download/v1.33.1/proxy_1.33.1_linux_amd64.tar.gz"
+      sha256 "d8ea595dfac964b9d0a96a7988d6e7aec316cb212974216cd461e8d3eee876df"
       define_method(:install) do
         bin.install "proxy"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fortio/proxy/releases/download/v1.33.0/proxy_1.33.0_linux_arm64.tar.gz"
-      sha256 "e6a332e0ec6b5e505bbeaa6f6986e2d84c2c6a7a9d70a386bdf8b5e3ffbfb235"
+      url "https://github.com/fortio/proxy/releases/download/v1.33.1/proxy_1.33.1_linux_arm64.tar.gz"
+      sha256 "5807cee26c2e5c2a5421233fdde761fb0deeb25d3194d9ffebdf107cfeb5e951"
       define_method(:install) do
         bin.install "proxy"
       end
